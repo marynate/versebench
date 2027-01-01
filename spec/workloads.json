@@ -1,0 +1,245 @@
+{
+  "version": "1.0",
+  "workloads": {
+    "B01": {
+      "title": "Integer arithmetic",
+      "input": "1,000,000 iterations",
+      "scales": {
+        "default": {
+          "size": 1000000,
+          "checksum": -500000
+        }
+      },
+      "contract": "Sum i for even i and subtract i for odd i, for 0 ≤ i < n."
+    },
+    "B02": {
+      "title": "Function calls",
+      "input": "1,000,000 calls",
+      "scales": {
+        "default": {
+          "size": 1000000,
+          "checksum": 1499999500000
+        }
+      },
+      "contract": "Call f(i) = 3i + 1 and sum results. Normal inlining is allowed."
+    },
+    "B03": {
+      "title": "Array operations",
+      "input": "100,000 items",
+      "scales": {
+        "default": {
+          "size": 100000,
+          "checksum": 14999950000
+        }
+      },
+      "contract": "Create integers initialized to i, update each to 3i + 1, and sum."
+    },
+    "B04": {
+      "title": "Map operations",
+      "input": "10,000 keys",
+      "scales": {
+        "default": {
+          "size": 10000,
+          "checksum": 25000000
+        }
+      },
+      "contract": "Insert i → 3i + 1, update even keys to i, delete odd keys, sum values plus count."
+    },
+    "B05": {
+      "title": "Object allocation",
+      "input": "100,000 objects",
+      "scales": {
+        "default": {
+          "size": 100000,
+          "checksum": 20000400000
+        }
+      },
+      "contract": "Allocate four-field records in batches of 1,000; traverse all fields, then release batch references."
+    },
+    "B06": {
+      "title": "Entity simulation",
+      "input": "10,000 entities · 60 ticks",
+      "scales": {
+        "default": {
+          "size": 10000,
+          "checksum": 12723750
+        }
+      },
+      "contract": "Initialize x=i/8, y=−i/8, velocities 1/4 and −1/8. Update positions for 60 ticks and sum x−y."
+    },
+    "B07": {
+      "title": "A* pathfinding",
+      "input": "128×128 grid · 32 paths",
+      "scales": {
+        "default": {
+          "size": 1,
+          "checksum": 5312
+        }
+      },
+      "contract": "Four-neighbor A* with deterministic obstacles, Manhattan heuristic and fixed binary-heap tie order. Sum shortest distances."
+    },
+    "B08": {
+      "title": "Mesh processing",
+      "input": "100,000 vertices",
+      "scales": {
+        "default": {
+          "size": 100000,
+          "checksum": 73885746
+        }
+      },
+      "contract": "Generate deterministic vertices and indexed triangles, apply affine transform and checksum indexed vertex data."
+    },
+    "B09": {
+      "title": "Recursive calls",
+      "input": "Fibonacci depth 20",
+      "scales": {
+        "small": {
+          "size": 12,
+          "checksum": 144
+        },
+        "default": {
+          "size": 20,
+          "checksum": 6765
+        },
+        "large": {
+          "size": 24,
+          "checksum": 46368
+        }
+      },
+      "contract": "Naive binary Fibonacci recursion, no memoization; fib(0)=0, fib(1)=1."
+    },
+    "B10": {
+      "title": "Object graph",
+      "input": "10,000 nodes",
+      "scales": {
+        "small": {
+          "size": 100,
+          "checksum": 9900
+        },
+        "default": {
+          "size": 10000,
+          "checksum": 99990000
+        },
+        "large": {
+          "size": 100000,
+          "checksum": 9999900000
+        }
+      },
+      "contract": "Reference nodes have two cyclic links. Traverse both, sum linked IDs, release roots; lifetime policy is disclosed."
+    },
+    "B11": {
+      "title": "String processing",
+      "input": "10,000 records",
+      "scales": {
+        "small": {
+          "size": 100,
+          "checksum": 9709
+        },
+        "default": {
+          "size": 10000,
+          "checksum": 5484604
+        },
+        "large": {
+          "size": 100000,
+          "checksum": 54849685
+        }
+      },
+      "contract": "Build valid ASCII item records and parse both decimal fields; sum the values plus one per record."
+    },
+    "B12": {
+      "title": "Dynamic dispatch",
+      "input": "100,000 calls",
+      "scales": {
+        "small": {
+          "size": 1000,
+          "checksum": 501000
+        },
+        "default": {
+          "size": 100000,
+          "checksum": 5000100000
+        },
+        "large": {
+          "size": 1000000,
+          "checksum": 500001000000
+        }
+      },
+      "contract": "Select among four receivers and call through a common dispatch interface; sum results."
+    },
+    "B13": {
+      "title": "Event dispatch",
+      "input": "10,000 events · 8 listeners",
+      "scales": {
+        "small": {
+          "size": 100,
+          "checksum": 42400
+        },
+        "default": {
+          "size": 10000,
+          "checksum": 400240000
+        },
+        "large": {
+          "size": 100000,
+          "checksum": 40002400000
+        }
+      },
+      "contract": "Invoke eight registered callbacks in registration order; sum independent listener accumulators."
+    },
+    "B14": {
+      "title": "Spatial query",
+      "input": "10,000 points · 32 queries",
+      "scales": {
+        "small": {
+          "size": 100,
+          "checksum": 91
+        },
+        "default": {
+          "size": 10000,
+          "checksum": 12155831
+        },
+        "large": {
+          "size": 100000,
+          "checksum": 1079294244
+        }
+      },
+      "contract": "Uniform grid buckets, radius-12 inclusive squared-distance queries; retain distinct point IDs."
+    },
+    "B15": {
+      "title": "Behavior simulation",
+      "input": "1,000 agents · 60 ticks",
+      "scales": {
+        "small": {
+          "size": 100,
+          "checksum": 18692
+        },
+        "default": {
+          "size": 1000,
+          "checksum": 186747
+        },
+        "large": {
+          "size": 10000,
+          "checksum": 1863036
+        }
+      },
+      "contract": "Synchronous ticks with energy-driven state transitions, clamped energy and a final state checksum."
+    },
+    "B16": {
+      "title": "Inventory simulation",
+      "input": "1,000 inventories · 32 rounds",
+      "scales": {
+        "small": {
+          "size": 100,
+          "checksum": 424342
+        },
+        "default": {
+          "size": 1000,
+          "checksum": 4275310
+        },
+        "large": {
+          "size": 10000,
+          "checksum": 42830710
+        }
+      },
+      "contract": "Sequential unit transfers between 16-key inventories; weighted quantity checksum and conservation checks."
+    }
+  }
+}

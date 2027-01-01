@@ -1,0 +1,1116 @@
+{
+  "environment": {
+    "cpu": "CPU model not recorded in measurement receipts",
+    "os": "Windows 11"
+  },
+  "measurement_dates_utc": [
+    "2027-01-01"
+  ],
+  "pending": [
+    "B09",
+    "B10",
+    "B11",
+    "B12",
+    "B13",
+    "B14",
+    "B15",
+    "B16"
+  ],
+  "preview": false,
+  "profiles": [
+    {
+      "id": "verse-standalone",
+      "label": "Verse Standalone"
+    },
+    {
+      "id": "verse-vm",
+      "label": "Epic Verse VM"
+    },
+    {
+      "id": "verse-bpvm",
+      "label": "Epic Verse BPVM"
+    },
+    {
+      "id": "gdscript",
+      "label": "GDScript"
+    },
+    {
+      "id": "angelscript",
+      "label": "AngelScript"
+    },
+    {
+      "id": "lua54",
+      "label": "Lua 5.4"
+    },
+    {
+      "id": "python",
+      "label": "Python"
+    },
+    {
+      "id": "node",
+      "label": "Node.js"
+    },
+    {
+      "id": "csharp",
+      "label": "C#"
+    },
+    {
+      "id": "cpp",
+      "label": "C++"
+    }
+  ],
+  "protocol": {
+    "batches": 3,
+    "preflight_mean_max_pct": 15,
+    "preflight_p95_max_pct": 30,
+    "samples_per_batch": 20,
+    "warmups_per_batch": 5
+  },
+  "schema": 1,
+  "snapshot_id": "2027-01-01-r03-snapshot-08",
+  "suite_version": "1.0",
+  "timing_mode": "process_to_result",
+  "units": "ms",
+  "workloads": [
+    {
+      "contract": "Sum i for even i and subtract i for odd i, for 0 ≤ i < n.",
+      "id": "B01",
+      "input": "1,000,000 iterations",
+      "measurement_date_utc": "2027-01-01",
+      "results": [
+        {
+          "build": "Shipping",
+          "cohort": "scalar arithmetic; runtime optimizer may transform loops",
+          "mad_ms": 4.72765,
+          "measured_samples": 60,
+          "median_ms": 366.86095,
+          "p10_ms": 361.37573,
+          "p90_ms": 381.85652,
+          "profile": "verse-standalone",
+          "status": "PASS",
+          "version": "0.1.0"
+        },
+        {
+          "build": "Shipping",
+          "cohort": "scalar arithmetic; runtime optimizer may transform loops",
+          "mad_ms": 5.2174,
+          "measured_samples": 60,
+          "median_ms": 501.8567,
+          "p10_ms": 494.94835,
+          "p90_ms": 511.75801,
+          "profile": "verse-vm",
+          "status": "PASS",
+          "version": "UE 6.0.0"
+        },
+        {
+          "build": "Shipping",
+          "cohort": "scalar arithmetic; runtime optimizer may transform loops",
+          "mad_ms": 9.4005,
+          "measured_samples": 60,
+          "median_ms": 1205.55045,
+          "p10_ms": 1192.66415,
+          "p90_ms": 1226.96392,
+          "profile": "verse-bpvm",
+          "status": "PASS",
+          "version": "UE 6.0.0"
+        },
+        {
+          "build": "Official stable build",
+          "cohort": "scalar arithmetic; runtime optimizer may transform loops",
+          "mad_ms": 7.34835,
+          "measured_samples": 60,
+          "median_ms": 504.07275,
+          "p10_ms": 496.91368,
+          "p90_ms": 596.55485,
+          "profile": "gdscript",
+          "status": "PASS",
+          "version": "Godot 4.8 stable"
+        },
+        {
+          "build": "Release",
+          "cohort": "scalar arithmetic; runtime optimizer may transform loops",
+          "mad_ms": 0.8812,
+          "measured_samples": 60,
+          "median_ms": 53.8949,
+          "p10_ms": 52.65541,
+          "p90_ms": 57.49896,
+          "profile": "angelscript",
+          "status": "PASS",
+          "version": "2.39.0"
+        },
+        {
+          "build": "Runtime distribution; compiler configuration not recorded",
+          "cohort": "scalar arithmetic; runtime optimizer may transform loops",
+          "mad_ms": 0.659,
+          "measured_samples": 60,
+          "median_ms": 27.44915,
+          "p10_ms": 26.63444,
+          "p90_ms": 31.22033,
+          "profile": "lua54",
+          "status": "PASS",
+          "version": "5.4.9"
+        },
+        {
+          "build": "Runtime distribution; compiler configuration not recorded",
+          "cohort": "scalar arithmetic; runtime optimizer may transform loops",
+          "mad_ms": 1.51805,
+          "measured_samples": 60,
+          "median_ms": 90.4207,
+          "p10_ms": 88.11855,
+          "p90_ms": 93.53863,
+          "profile": "python",
+          "status": "PASS",
+          "version": "3.12.11"
+        },
+        {
+          "build": "Runtime distribution; compiler configuration not recorded",
+          "cohort": "scalar arithmetic; runtime optimizer may transform loops",
+          "mad_ms": 1.79665,
+          "measured_samples": 60,
+          "median_ms": 57.4668,
+          "p10_ms": 55.1072,
+          "p90_ms": 60.42944,
+          "profile": "node",
+          "status": "PASS",
+          "version": "24.19.0"
+        },
+        {
+          "build": "Release · core executable",
+          "cohort": "scalar arithmetic; runtime optimizer may transform loops",
+          "mad_ms": 1.22155,
+          "measured_samples": 60,
+          "median_ms": 68.47155,
+          "p10_ms": 67.04696,
+          "p90_ms": 103.99023,
+          "profile": "csharp",
+          "status": "PASS",
+          "version": ".NET 10.0.12"
+        },
+        {
+          "build": "Release · C++17 /O2 · core executable",
+          "cohort": "scalar arithmetic; runtime optimizer may transform loops",
+          "mad_ms": 0.7307,
+          "measured_samples": 60,
+          "median_ms": 17.99235,
+          "p10_ms": 17.00882,
+          "p90_ms": 54.49941,
+          "profile": "cpp",
+          "status": "PASS",
+          "version": "MSVC 194435228"
+        }
+      ],
+      "scale": "default",
+      "title": "Integer arithmetic"
+    },
+    {
+      "contract": "Call f(i) = 3i + 1 and sum results. Normal inlining is allowed.",
+      "id": "B02",
+      "input": "1,000,000 calls",
+      "measurement_date_utc": "2027-01-01",
+      "results": [
+        {
+          "build": "Shipping",
+          "cohort": "direct call; inlining permitted",
+          "mad_ms": 2.2414,
+          "measured_samples": 60,
+          "median_ms": 354.8017,
+          "p10_ms": 350.98592,
+          "p90_ms": 359.51281,
+          "profile": "verse-standalone",
+          "status": "PASS",
+          "version": "0.1.0"
+        },
+        {
+          "build": "Shipping",
+          "cohort": "direct call; inlining permitted",
+          "mad_ms": 4.76175,
+          "measured_samples": 60,
+          "median_ms": 480.3853,
+          "p10_ms": 472.64032,
+          "p90_ms": 492.60815,
+          "profile": "verse-vm",
+          "status": "PASS",
+          "version": "UE 6.0.0"
+        },
+        {
+          "build": "Shipping",
+          "cohort": "direct call; inlining permitted",
+          "mad_ms": 6.6349,
+          "measured_samples": 60,
+          "median_ms": 969.6061,
+          "p10_ms": 955.33858,
+          "p90_ms": 983.27458,
+          "profile": "verse-bpvm",
+          "status": "PASS",
+          "version": "UE 6.0.0"
+        },
+        {
+          "build": "Official stable build",
+          "cohort": "direct call; inlining permitted",
+          "mad_ms": 3.0676,
+          "measured_samples": 60,
+          "median_ms": 593.0109,
+          "p10_ms": 588.96016,
+          "p90_ms": 612.81779,
+          "profile": "gdscript",
+          "status": "PASS",
+          "version": "Godot 4.8 stable"
+        },
+        {
+          "build": "Release",
+          "cohort": "direct call; inlining permitted",
+          "mad_ms": 1.12215,
+          "measured_samples": 60,
+          "median_ms": 68.78195,
+          "p10_ms": 67.35742,
+          "p90_ms": 75.3646,
+          "profile": "angelscript",
+          "status": "PASS",
+          "version": "2.39.0"
+        },
+        {
+          "build": "Runtime distribution; compiler configuration not recorded",
+          "cohort": "direct call; inlining permitted",
+          "mad_ms": 1.0626,
+          "measured_samples": 60,
+          "median_ms": 36.76225,
+          "p10_ms": 35.49811,
+          "p90_ms": 39.00888,
+          "profile": "lua54",
+          "status": "PASS",
+          "version": "5.4.9"
+        },
+        {
+          "build": "Runtime distribution; compiler configuration not recorded",
+          "cohort": "direct call; inlining permitted",
+          "mad_ms": 1.7308,
+          "measured_samples": 60,
+          "median_ms": 112.6097,
+          "p10_ms": 110.32926,
+          "p90_ms": 122.39678,
+          "profile": "python",
+          "status": "PASS",
+          "version": "3.12.11"
+        },
+        {
+          "build": "Runtime distribution; compiler configuration not recorded",
+          "cohort": "direct call; inlining permitted",
+          "mad_ms": 1.12165,
+          "measured_samples": 60,
+          "median_ms": 57.46785,
+          "p10_ms": 55.853,
+          "p90_ms": 61.31405,
+          "profile": "node",
+          "status": "PASS",
+          "version": "24.19.0"
+        },
+        {
+          "build": "Release · core executable",
+          "cohort": "direct call; inlining permitted",
+          "mad_ms": 1.52,
+          "measured_samples": 60,
+          "median_ms": 68.679,
+          "p10_ms": 66.55492,
+          "p90_ms": 72.31265,
+          "profile": "csharp",
+          "status": "PASS",
+          "version": ".NET 10.0.12"
+        },
+        {
+          "build": "Release · C++17 /O2 · core executable",
+          "cohort": "direct call; inlining permitted",
+          "mad_ms": 0.72475,
+          "measured_samples": 60,
+          "median_ms": 18.17615,
+          "p10_ms": 17.13714,
+          "p90_ms": 19.804,
+          "profile": "cpp",
+          "status": "PASS",
+          "version": "MSVC 194435228"
+        }
+      ],
+      "scale": "default",
+      "title": "Function calls"
+    },
+    {
+      "contract": "Create integers initialized to i, update each to 3i + 1, and sum.",
+      "id": "B03",
+      "input": "100,000 items",
+      "measurement_date_utc": "2027-01-01",
+      "results": [
+        {
+          "build": "Shipping",
+          "cohort": "array comprehension; indexed mutation",
+          "mad_ms": 3.9222,
+          "measured_samples": 60,
+          "median_ms": 179.57315,
+          "p10_ms": 173.20381,
+          "p90_ms": 192.56042,
+          "profile": "verse-standalone",
+          "status": "PASS",
+          "version": "0.1.0"
+        },
+        {
+          "build": "Shipping",
+          "cohort": "array comprehension; indexed mutation",
+          "mad_ms": 5.974,
+          "measured_samples": 60,
+          "median_ms": 309.8908,
+          "p10_ms": 298.97153,
+          "p90_ms": 323.96176,
+          "profile": "verse-vm",
+          "status": "PASS",
+          "version": "UE 6.0.0"
+        },
+        {
+          "build": "Shipping",
+          "cohort": "array comprehension; indexed mutation",
+          "mad_ms": 6.09925,
+          "measured_samples": 60,
+          "median_ms": 495.43465,
+          "p10_ms": 488.43414,
+          "p90_ms": 515.68815,
+          "profile": "verse-bpvm",
+          "status": "PASS",
+          "version": "UE 6.0.0"
+        },
+        {
+          "build": "Official stable build",
+          "cohort": "growing array",
+          "mad_ms": 1.78435,
+          "measured_samples": 60,
+          "median_ms": 499.3771,
+          "p10_ms": 496.17373,
+          "p90_ms": 504.75012,
+          "profile": "gdscript",
+          "status": "PASS",
+          "version": "Godot 4.8 stable"
+        },
+        {
+          "build": "Release",
+          "cohort": "fixed array",
+          "mad_ms": 1.245,
+          "measured_samples": 60,
+          "median_ms": 33.6199,
+          "p10_ms": 32.02713,
+          "p90_ms": 37.02397,
+          "profile": "angelscript",
+          "status": "PASS",
+          "version": "2.39.0"
+        },
+        {
+          "build": "Runtime distribution; compiler configuration not recorded",
+          "cohort": "growing table; integer keys",
+          "mad_ms": 0.9191,
+          "measured_samples": 60,
+          "median_ms": 22.3749,
+          "p10_ms": 21.07253,
+          "p90_ms": 26.44756,
+          "profile": "lua54",
+          "status": "PASS",
+          "version": "5.4.9"
+        },
+        {
+          "build": "Runtime distribution; compiler configuration not recorded",
+          "cohort": "list comprehension",
+          "mad_ms": 0.88165,
+          "measured_samples": 60,
+          "median_ms": 52.23005,
+          "p10_ms": 51.12548,
+          "p90_ms": 56.92737,
+          "profile": "python",
+          "status": "PASS",
+          "version": "3.12.11"
+        },
+        {
+          "build": "Runtime distribution; compiler configuration not recorded",
+          "cohort": "growing array",
+          "mad_ms": 1.1765,
+          "measured_samples": 60,
+          "median_ms": 61.03655,
+          "p10_ms": 59.01361,
+          "p90_ms": 64.80623,
+          "profile": "node",
+          "status": "PASS",
+          "version": "24.19.0"
+        },
+        {
+          "build": "Release · core executable",
+          "cohort": "growing List<long>",
+          "mad_ms": 1.50085,
+          "measured_samples": 60,
+          "median_ms": 69.7337,
+          "p10_ms": 68.01965,
+          "p90_ms": 83.21306,
+          "profile": "csharp",
+          "status": "PASS",
+          "version": ".NET 10.0.12"
+        },
+        {
+          "build": "Release · C++17 /O2 · core executable",
+          "cohort": "growing vector",
+          "mad_ms": 0.71915,
+          "measured_samples": 60,
+          "median_ms": 18.5701,
+          "p10_ms": 17.5359,
+          "p90_ms": 20.31381,
+          "profile": "cpp",
+          "status": "PASS",
+          "version": "MSVC 194435228"
+        }
+      ],
+      "scale": "default",
+      "title": "Array operations"
+    },
+    {
+      "contract": "Insert i → 3i + 1, update even keys to i, delete odd keys, sum values plus count.",
+      "id": "B04",
+      "input": "10,000 keys",
+      "measurement_date_utc": "2027-01-01",
+      "results": [
+        {
+          "build": "Shipping",
+          "cohort": "map reconstruction",
+          "mad_ms": 3.6067,
+          "measured_samples": 60,
+          "median_ms": 137.9782,
+          "p10_ms": 133.89692,
+          "p90_ms": 145.61069,
+          "profile": "verse-standalone",
+          "status": "PASS",
+          "version": "0.1.0"
+        },
+        {
+          "build": "Shipping",
+          "cohort": "map reconstruction",
+          "mad_ms": 7.34565,
+          "measured_samples": 60,
+          "median_ms": 279.9384,
+          "p10_ms": 271.70832,
+          "p90_ms": 320.41827,
+          "profile": "verse-vm",
+          "status": "PASS",
+          "version": "UE 6.0.0"
+        },
+        {
+          "build": "Shipping",
+          "cohort": "map reconstruction",
+          "mad_ms": 5.07785,
+          "measured_samples": 60,
+          "median_ms": 365.5817,
+          "p10_ms": 357.70904,
+          "p90_ms": 383.83507,
+          "profile": "verse-bpvm",
+          "status": "PASS",
+          "version": "UE 6.0.0"
+        },
+        {
+          "build": "Official stable build",
+          "cohort": "integer Dictionary",
+          "mad_ms": 2.9226,
+          "measured_samples": 60,
+          "median_ms": 499.78445,
+          "p10_ms": 496.2986,
+          "p90_ms": 511.09079,
+          "profile": "gdscript",
+          "status": "PASS",
+          "version": "Godot 4.8 stable"
+        },
+        {
+          "build": "Release",
+          "cohort": "dictionary string keys",
+          "mad_ms": 0.803,
+          "measured_samples": 60,
+          "median_ms": 37.4218,
+          "p10_ms": 36.23255,
+          "p90_ms": 41.77898,
+          "profile": "angelscript",
+          "status": "PASS",
+          "version": "2.39.0"
+        },
+        {
+          "build": "Runtime distribution; compiler configuration not recorded",
+          "cohort": "table integer keys; array-part eligible",
+          "mad_ms": 0.58965,
+          "measured_samples": 60,
+          "median_ms": 18.19905,
+          "p10_ms": 17.34221,
+          "p90_ms": 20.65523,
+          "profile": "lua54",
+          "status": "PASS",
+          "version": "5.4.9"
+        },
+        {
+          "build": "Runtime distribution; compiler configuration not recorded",
+          "cohort": "integer dict",
+          "mad_ms": 0.78515,
+          "measured_samples": 60,
+          "median_ms": 43.0693,
+          "p10_ms": 42.23232,
+          "p90_ms": 46.16754,
+          "profile": "python",
+          "status": "PASS",
+          "version": "3.12.11"
+        },
+        {
+          "build": "Runtime distribution; compiler configuration not recorded",
+          "cohort": "integer Map",
+          "mad_ms": 1.434,
+          "measured_samples": 60,
+          "median_ms": 56.6952,
+          "p10_ms": 54.55352,
+          "p90_ms": 61.03781,
+          "profile": "node",
+          "status": "PASS",
+          "version": "24.19.0"
+        },
+        {
+          "build": "Release · core executable",
+          "cohort": "integer Dictionary",
+          "mad_ms": 1.26035,
+          "measured_samples": 60,
+          "median_ms": 72.80445,
+          "p10_ms": 71.0919,
+          "p90_ms": 75.04471,
+          "profile": "csharp",
+          "status": "PASS",
+          "version": ".NET 10.0.12"
+        },
+        {
+          "build": "Release · C++17 /O2 · core executable",
+          "cohort": "integer unordered_map",
+          "mad_ms": 0.77205,
+          "measured_samples": 60,
+          "median_ms": 18.4179,
+          "p10_ms": 17.48865,
+          "p90_ms": 21.68538,
+          "profile": "cpp",
+          "status": "PASS",
+          "version": "MSVC 194435228"
+        }
+      ],
+      "scale": "default",
+      "title": "Map operations"
+    },
+    {
+      "contract": "Allocate four-field records in batches of 1,000; traverse all fields, then release batch references.",
+      "id": "B05",
+      "input": "100,000 objects",
+      "measurement_date_utc": "2027-01-01",
+      "results": [
+        {
+          "build": "Shipping",
+          "cohort": "class object allocation",
+          "mad_ms": 4.31115,
+          "measured_samples": 60,
+          "median_ms": 197.05645,
+          "p10_ms": 190.70232,
+          "p90_ms": 205.5944,
+          "profile": "verse-standalone",
+          "status": "PASS",
+          "version": "0.1.0"
+        },
+        {
+          "build": "Shipping",
+          "cohort": "class object allocation",
+          "mad_ms": 5.0938,
+          "measured_samples": 60,
+          "median_ms": 339.3181,
+          "p10_ms": 332.54754,
+          "p90_ms": 349.66675,
+          "profile": "verse-vm",
+          "status": "PASS",
+          "version": "UE 6.0.0"
+        },
+        {
+          "build": "Shipping",
+          "cohort": "class object allocation",
+          "mad_ms": 8.8472,
+          "measured_samples": 60,
+          "median_ms": 1377.8106,
+          "p10_ms": 1362.09892,
+          "p90_ms": 1408.63995,
+          "profile": "verse-bpvm",
+          "status": "PASS",
+          "version": "UE 6.0.0"
+        },
+        {
+          "build": "Official stable build",
+          "cohort": "RefCounted records",
+          "mad_ms": 2.3224,
+          "measured_samples": 60,
+          "median_ms": 592.22775,
+          "p10_ms": 589.33572,
+          "p90_ms": 605.54158,
+          "profile": "gdscript",
+          "status": "PASS",
+          "version": "Godot 4.8 stable"
+        },
+        {
+          "build": "Release",
+          "cohort": "class handles",
+          "mad_ms": 0.65595,
+          "measured_samples": 60,
+          "median_ms": 74.6829,
+          "p10_ms": 73.54054,
+          "p90_ms": 76.77957,
+          "profile": "angelscript",
+          "status": "PASS",
+          "version": "2.39.0"
+        },
+        {
+          "build": "Runtime distribution; compiler configuration not recorded",
+          "cohort": "managed tables",
+          "mad_ms": 0.6924,
+          "measured_samples": 60,
+          "median_ms": 49.52405,
+          "p10_ms": 48.60133,
+          "p90_ms": 52.88393,
+          "profile": "lua54",
+          "status": "PASS",
+          "version": "5.4.9"
+        },
+        {
+          "build": "Runtime distribution; compiler configuration not recorded",
+          "cohort": "managed list records",
+          "mad_ms": 1.54135,
+          "measured_samples": 60,
+          "median_ms": 71.8027,
+          "p10_ms": 70.0285,
+          "p90_ms": 77.96232,
+          "profile": "python",
+          "status": "PASS",
+          "version": "3.12.11"
+        },
+        {
+          "build": "Runtime distribution; compiler configuration not recorded",
+          "cohort": "managed objects",
+          "mad_ms": 1.4097,
+          "measured_samples": 60,
+          "median_ms": 63.8663,
+          "p10_ms": 61.98755,
+          "p90_ms": 67.86519,
+          "profile": "node",
+          "status": "PASS",
+          "version": "24.19.0"
+        },
+        {
+          "build": "Release · core executable",
+          "cohort": "managed reference objects",
+          "mad_ms": 0.94155,
+          "measured_samples": 60,
+          "median_ms": 70.6648,
+          "p10_ms": 69.54198,
+          "p90_ms": 73.60366,
+          "profile": "csharp",
+          "status": "PASS",
+          "version": ".NET 10.0.12"
+        },
+        {
+          "build": "Release · C++17 /O2 · core executable",
+          "cohort": "unique_ptr records; native destruction",
+          "mad_ms": 0.68215,
+          "measured_samples": 60,
+          "median_ms": 23.1727,
+          "p10_ms": 22.22884,
+          "p90_ms": 24.92998,
+          "profile": "cpp",
+          "status": "PASS",
+          "version": "MSVC 194435228"
+        }
+      ],
+      "scale": "default",
+      "title": "Object allocation"
+    },
+    {
+      "contract": "Initialize x=i/8, y=−i/8, velocities 1/4 and −1/8. Update positions for 60 ticks and sum x−y.",
+      "id": "B06",
+      "input": "10,000 entities · 60 ticks",
+      "measurement_date_utc": "2027-01-01",
+      "results": [
+        {
+          "build": "Shipping",
+          "cohort": "struct replacement per update",
+          "mad_ms": 5.1563,
+          "measured_samples": 60,
+          "median_ms": 612.35895,
+          "p10_ms": 603.52572,
+          "p90_ms": 625.24753,
+          "profile": "verse-standalone",
+          "status": "PASS",
+          "version": "0.1.0"
+        },
+        {
+          "build": "Shipping",
+          "cohort": "struct replacement per update",
+          "mad_ms": 5.465,
+          "measured_samples": 60,
+          "median_ms": 751.55065,
+          "p10_ms": 741.42075,
+          "p90_ms": 762.24337,
+          "profile": "verse-vm",
+          "status": "PASS",
+          "version": "UE 6.0.0"
+        },
+        {
+          "build": "Shipping",
+          "cohort": "struct replacement per update",
+          "mad_ms": 6.9816,
+          "measured_samples": 60,
+          "median_ms": 1558.60195,
+          "p10_ms": 1545.95139,
+          "p90_ms": 1578.92239,
+          "profile": "verse-bpvm",
+          "status": "PASS",
+          "version": "UE 6.0.0"
+        },
+        {
+          "build": "Official stable build",
+          "cohort": "mutable array records",
+          "mad_ms": 2.5158,
+          "measured_samples": 60,
+          "median_ms": 592.1957,
+          "p10_ms": 588.59109,
+          "p90_ms": 599.76108,
+          "profile": "gdscript",
+          "status": "PASS",
+          "version": "Godot 4.8 stable"
+        },
+        {
+          "build": "Release",
+          "cohort": "mutable class handles",
+          "mad_ms": 0.62645,
+          "measured_samples": 60,
+          "median_ms": 65.79345,
+          "p10_ms": 64.62944,
+          "p90_ms": 67.74712,
+          "profile": "angelscript",
+          "status": "PASS",
+          "version": "2.39.0"
+        },
+        {
+          "build": "Runtime distribution; compiler configuration not recorded",
+          "cohort": "mutable table records",
+          "mad_ms": 0.913,
+          "measured_samples": 60,
+          "median_ms": 35.8359,
+          "p10_ms": 34.36044,
+          "p90_ms": 39.44683,
+          "profile": "lua54",
+          "status": "PASS",
+          "version": "5.4.9"
+        },
+        {
+          "build": "Runtime distribution; compiler configuration not recorded",
+          "cohort": "mutable list records",
+          "mad_ms": 1.398,
+          "measured_samples": 60,
+          "median_ms": 91.50175,
+          "p10_ms": 89.61533,
+          "p90_ms": 96.6192,
+          "profile": "python",
+          "status": "PASS",
+          "version": "3.12.11"
+        },
+        {
+          "build": "Runtime distribution; compiler configuration not recorded",
+          "cohort": "mutable array records",
+          "mad_ms": 1.2348,
+          "measured_samples": 60,
+          "median_ms": 63.3285,
+          "p10_ms": 61.19877,
+          "p90_ms": 67.52973,
+          "profile": "node",
+          "status": "PASS",
+          "version": "24.19.0"
+        },
+        {
+          "build": "Release · core executable",
+          "cohort": "fixed array; value records",
+          "mad_ms": 1.6404,
+          "measured_samples": 60,
+          "median_ms": 69.01805,
+          "p10_ms": 67.27469,
+          "p90_ms": 76.06794,
+          "profile": "csharp",
+          "status": "PASS",
+          "version": ".NET 10.0.12"
+        },
+        {
+          "build": "Release · C++17 /O2 · core executable",
+          "cohort": "growing vector; value records",
+          "mad_ms": 0.6892,
+          "measured_samples": 60,
+          "median_ms": 19.32905,
+          "p10_ms": 17.47906,
+          "p90_ms": 20.13408,
+          "profile": "cpp",
+          "status": "PASS",
+          "version": "MSVC 194435228"
+        }
+      ],
+      "scale": "default",
+      "title": "Entity simulation"
+    },
+    {
+      "contract": "Four-neighbor A* with deterministic obstacles, Manhattan heuristic and fixed binary-heap tie order. Sum shortest distances.",
+      "id": "B07",
+      "input": "128×128 grid · 32 paths",
+      "measurement_date_utc": "2027-01-01",
+      "results": [
+        {
+          "build": "Shipping",
+          "cohort": "preallocated heap 4*width*height+1 per path",
+          "mad_ms": 10.84255,
+          "measured_samples": 60,
+          "median_ms": 1386.60985,
+          "p10_ms": 1364.27497,
+          "p90_ms": 1411.03785,
+          "profile": "verse-standalone",
+          "status": "PASS",
+          "version": "0.1.0"
+        },
+        {
+          "build": "Shipping",
+          "cohort": "preallocated heap 4*width*height+1 per path",
+          "mad_ms": 12.75065,
+          "measured_samples": 60,
+          "median_ms": 1553.5969,
+          "p10_ms": 1524.99073,
+          "p90_ms": 1588.79237,
+          "profile": "verse-vm",
+          "status": "PASS",
+          "version": "UE 6.0.0"
+        },
+        {
+          "build": "Shipping",
+          "cohort": "preallocated heap 4*width*height+1 per path",
+          "mad_ms": 19.2679,
+          "measured_samples": 60,
+          "median_ms": 3577.5572,
+          "p10_ms": 3550.35974,
+          "p90_ms": 3624.05409,
+          "profile": "verse-bpvm",
+          "status": "PASS",
+          "version": "UE 6.0.0"
+        },
+        {
+          "build": "Official stable build",
+          "cohort": "dynamic binary heap",
+          "mad_ms": 2.50545,
+          "measured_samples": 60,
+          "median_ms": 687.59435,
+          "p10_ms": 684.27584,
+          "p90_ms": 694.60376,
+          "profile": "gdscript",
+          "status": "PASS",
+          "version": "Godot 4.8 stable"
+        },
+        {
+          "build": "Release",
+          "cohort": "dynamic binary heap",
+          "mad_ms": 1.27075,
+          "measured_samples": 60,
+          "median_ms": 124.60085,
+          "p10_ms": 122.83885,
+          "p90_ms": 134.19897,
+          "profile": "angelscript",
+          "status": "PASS",
+          "version": "2.39.0"
+        },
+        {
+          "build": "Runtime distribution; compiler configuration not recorded",
+          "cohort": "dynamic binary heap",
+          "mad_ms": 0.9545,
+          "measured_samples": 60,
+          "median_ms": 66.7827,
+          "p10_ms": 65.29578,
+          "p90_ms": 68.93061,
+          "profile": "lua54",
+          "status": "PASS",
+          "version": "5.4.9"
+        },
+        {
+          "build": "Runtime distribution; compiler configuration not recorded",
+          "cohort": "dynamic binary heap",
+          "mad_ms": 1.1852,
+          "measured_samples": 60,
+          "median_ms": 87.85875,
+          "p10_ms": 85.73054,
+          "p90_ms": 91.08431,
+          "profile": "python",
+          "status": "PASS",
+          "version": "3.12.11"
+        },
+        {
+          "build": "Runtime distribution; compiler configuration not recorded",
+          "cohort": "dynamic binary heap",
+          "mad_ms": 1.64495,
+          "measured_samples": 60,
+          "median_ms": 75.2918,
+          "p10_ms": 72.5983,
+          "p90_ms": 81.12638,
+          "profile": "node",
+          "status": "PASS",
+          "version": "24.19.0"
+        },
+        {
+          "build": "Release · core executable",
+          "cohort": "custom dynamic binary heap",
+          "mad_ms": 2.37645,
+          "measured_samples": 60,
+          "median_ms": 83.69515,
+          "p10_ms": 80.91542,
+          "p90_ms": 90.43879,
+          "profile": "csharp",
+          "status": "PASS",
+          "version": ".NET 10.0.12"
+        },
+        {
+          "build": "Release · C++17 /O2 · core executable",
+          "cohort": "std::priority_queue",
+          "mad_ms": 0.55875,
+          "measured_samples": 60,
+          "median_ms": 19.827,
+          "p10_ms": 18.9468,
+          "p90_ms": 21.16581,
+          "profile": "cpp",
+          "status": "PASS",
+          "version": "MSVC 194435228"
+        }
+      ],
+      "scale": "default",
+      "title": "A* pathfinding"
+    },
+    {
+      "contract": "Generate deterministic vertices and indexed triangles, apply affine transform and checksum indexed vertex data.",
+      "id": "B08",
+      "input": "100,000 vertices",
+      "measurement_date_utc": "2027-01-01",
+      "results": [
+        {
+          "build": "Shipping",
+          "cohort": "struct replacement; indices",
+          "mad_ms": 4.8903,
+          "measured_samples": 60,
+          "median_ms": 420.0971,
+          "p10_ms": 414.42225,
+          "p90_ms": 433.83941,
+          "profile": "verse-standalone",
+          "status": "PASS",
+          "version": "0.1.0"
+        },
+        {
+          "build": "Shipping",
+          "cohort": "struct replacement; indices",
+          "mad_ms": 6.2469,
+          "measured_samples": 60,
+          "median_ms": 585.7502,
+          "p10_ms": 577.32529,
+          "p90_ms": 601.10147,
+          "profile": "verse-vm",
+          "status": "PASS",
+          "version": "UE 6.0.0"
+        },
+        {
+          "build": "Shipping",
+          "cohort": "struct replacement; indices",
+          "mad_ms": 6.65335,
+          "measured_samples": 60,
+          "median_ms": 1219.51595,
+          "p10_ms": 1207.00553,
+          "p90_ms": 1234.57965,
+          "profile": "verse-bpvm",
+          "status": "PASS",
+          "version": "UE 6.0.0"
+        },
+        {
+          "build": "Official stable build",
+          "cohort": "mutable array vertices; indices",
+          "mad_ms": 3.44625,
+          "measured_samples": 60,
+          "median_ms": 685.7457,
+          "p10_ms": 681.15474,
+          "p90_ms": 720.7644,
+          "profile": "gdscript",
+          "status": "PASS",
+          "version": "Godot 4.8 stable"
+        },
+        {
+          "build": "Release",
+          "cohort": "class handles; transform before triangle allocation",
+          "mad_ms": 2.42765,
+          "measured_samples": 60,
+          "median_ms": 109.83145,
+          "p10_ms": 106.63644,
+          "p90_ms": 114.53507,
+          "profile": "angelscript",
+          "status": "PASS",
+          "version": "2.39.0"
+        },
+        {
+          "build": "Runtime distribution; compiler configuration not recorded",
+          "cohort": "mutable table vertices; indices",
+          "mad_ms": 5.22835,
+          "measured_samples": 60,
+          "median_ms": 95.70405,
+          "p10_ms": 89.751,
+          "p90_ms": 109.77535,
+          "profile": "lua54",
+          "status": "PASS",
+          "version": "5.4.9"
+        },
+        {
+          "build": "Runtime distribution; compiler configuration not recorded",
+          "cohort": "mutable list vertices; indices",
+          "mad_ms": 1.2843,
+          "measured_samples": 60,
+          "median_ms": 108.7776,
+          "p10_ms": 107.10598,
+          "p90_ms": 112.61426,
+          "profile": "python",
+          "status": "PASS",
+          "version": "3.12.11"
+        },
+        {
+          "build": "Runtime distribution; compiler configuration not recorded",
+          "cohort": "mutable array vertices; indices",
+          "mad_ms": 2.17435,
+          "measured_samples": 60,
+          "median_ms": 109.9543,
+          "p10_ms": 106.84049,
+          "p90_ms": 130.82963,
+          "profile": "node",
+          "status": "PASS",
+          "version": "24.19.0"
+        },
+        {
+          "build": "Release · core executable",
+          "cohort": "fixed arrays; value records",
+          "mad_ms": 1.1614,
+          "measured_samples": 60,
+          "median_ms": 69.921,
+          "p10_ms": 68.21213,
+          "p90_ms": 73.44453,
+          "profile": "csharp",
+          "status": "PASS",
+          "version": ".NET 10.0.12"
+        },
+        {
+          "build": "Release · C++17 /O2 · core executable",
+          "cohort": "growing vectors; value records",
+          "mad_ms": 0.51425,
+          "measured_samples": 60,
+          "median_ms": 21.2571,
+          "p10_ms": 20.48969,
+          "p90_ms": 23.18999,
+          "profile": "cpp",
+          "status": "PASS",
+          "version": "MSVC 194435228"
+        }
+      ],
+      "scale": "default",
+      "title": "Mesh processing"
+    }
+  ]
+}

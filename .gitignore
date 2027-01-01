@@ -1,0 +1,11 @@
+# Generated benchmark output and build artifacts
+/.runs/
+/build/
+**/bin/
+**/obj/
+__pycache__/
+*.py[cod]
+*.exe
+*.dll
+*.pdb
+*.obj

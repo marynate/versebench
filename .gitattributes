@@ -1,0 +1,2 @@
+# Preserve exact source and result bytes for SHA-256 reproducibility.
+* -text
