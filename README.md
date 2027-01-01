@@ -5,9 +5,9 @@
 
 A reproducible benchmark suite for Verse and game scripting languages.
 
-Related: [VerseStandalone](https://github.com/marynate/verse-standalone).
+Related: [VerseStandalone repository](https://github.com/marynate/verse-standalone) · [Website](https://marynate.github.io/verse-standalone/) · [VersePlayground](https://marynate.github.io/verse-standalone/playground/).
 
-[View benchmark results](docs/index.html) · [Workload contracts](CONTRACTS.md) · [Run the benchmarks](REPRODUCE.md)
+[Benchmark website](https://marynate.github.io/versebench/) · [Workload contracts](CONTRACTS.md) · [Run the benchmarks](REPRODUCE.md)
 
 [![VerseBench controlled benchmark results](docs/benchmark-results.svg)](docs/index.html)
 
