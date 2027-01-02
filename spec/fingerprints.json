@@ -123,7 +123,7 @@
       "source_sha256": "e6394a1ede12e68c6a97009929dd58cfa9c0a27b5dcd9650651e9ed8081c4c71",
       "source_form": "file bytes",
       "runtime_version": ".NET 10.0.12",
-      "runtime_build": "Release · core executable",
+      "runtime_build": "Release \u00b7 core executable",
       "executable_sha256": "db0f7e448ddc031bd7a22c51f2bb25ed2de52d57f97347bf7046ab516a868d5b"
     },
     {
@@ -133,7 +133,7 @@
       "source_sha256": "8f4394dcb411f6203d614c20a123e91bdd8ba2f8f4076c5ea1c669552bebbecd",
       "source_form": "file bytes",
       "runtime_version": "MSVC 194435228",
-      "runtime_build": "Release · C++17 /O2 · core executable",
+      "runtime_build": "Release \u00b7 C++17 /O2 \u00b7 core executable",
       "executable_sha256": "be51c02e26309cccf11a314a81b9eda4844f340d51007453ef91999c9363ae2a"
     },
     {
@@ -223,7 +223,7 @@
       "source_sha256": "e6394a1ede12e68c6a97009929dd58cfa9c0a27b5dcd9650651e9ed8081c4c71",
       "source_form": "file bytes",
       "runtime_version": ".NET 10.0.12",
-      "runtime_build": "Release · core executable",
+      "runtime_build": "Release \u00b7 core executable",
       "executable_sha256": "db0f7e448ddc031bd7a22c51f2bb25ed2de52d57f97347bf7046ab516a868d5b"
     },
     {
@@ -233,7 +233,7 @@
       "source_sha256": "8f4394dcb411f6203d614c20a123e91bdd8ba2f8f4076c5ea1c669552bebbecd",
       "source_form": "file bytes",
       "runtime_version": "MSVC 194435228",
-      "runtime_build": "Release · C++17 /O2 · core executable",
+      "runtime_build": "Release \u00b7 C++17 /O2 \u00b7 core executable",
       "executable_sha256": "be51c02e26309cccf11a314a81b9eda4844f340d51007453ef91999c9363ae2a"
     },
     {
@@ -323,7 +323,7 @@
       "source_sha256": "e6394a1ede12e68c6a97009929dd58cfa9c0a27b5dcd9650651e9ed8081c4c71",
       "source_form": "file bytes",
       "runtime_version": ".NET 10.0.12",
-      "runtime_build": "Release · core executable",
+      "runtime_build": "Release \u00b7 core executable",
       "executable_sha256": "db0f7e448ddc031bd7a22c51f2bb25ed2de52d57f97347bf7046ab516a868d5b"
     },
     {
@@ -333,7 +333,7 @@
       "source_sha256": "8f4394dcb411f6203d614c20a123e91bdd8ba2f8f4076c5ea1c669552bebbecd",
       "source_form": "file bytes",
       "runtime_version": "MSVC 194435228",
-      "runtime_build": "Release · C++17 /O2 · core executable",
+      "runtime_build": "Release \u00b7 C++17 /O2 \u00b7 core executable",
       "executable_sha256": "be51c02e26309cccf11a314a81b9eda4844f340d51007453ef91999c9363ae2a"
     },
     {
@@ -423,7 +423,7 @@
       "source_sha256": "e6394a1ede12e68c6a97009929dd58cfa9c0a27b5dcd9650651e9ed8081c4c71",
       "source_form": "file bytes",
       "runtime_version": ".NET 10.0.12",
-      "runtime_build": "Release · core executable",
+      "runtime_build": "Release \u00b7 core executable",
       "executable_sha256": "db0f7e448ddc031bd7a22c51f2bb25ed2de52d57f97347bf7046ab516a868d5b"
     },
     {
@@ -433,7 +433,7 @@
       "source_sha256": "8f4394dcb411f6203d614c20a123e91bdd8ba2f8f4076c5ea1c669552bebbecd",
       "source_form": "file bytes",
       "runtime_version": "MSVC 194435228",
-      "runtime_build": "Release · C++17 /O2 · core executable",
+      "runtime_build": "Release \u00b7 C++17 /O2 \u00b7 core executable",
       "executable_sha256": "be51c02e26309cccf11a314a81b9eda4844f340d51007453ef91999c9363ae2a"
     },
     {
@@ -523,7 +523,7 @@
       "source_sha256": "e6394a1ede12e68c6a97009929dd58cfa9c0a27b5dcd9650651e9ed8081c4c71",
       "source_form": "file bytes",
       "runtime_version": ".NET 10.0.12",
-      "runtime_build": "Release · core executable",
+      "runtime_build": "Release \u00b7 core executable",
       "executable_sha256": "db0f7e448ddc031bd7a22c51f2bb25ed2de52d57f97347bf7046ab516a868d5b"
     },
     {
@@ -533,7 +533,7 @@
       "source_sha256": "8f4394dcb411f6203d614c20a123e91bdd8ba2f8f4076c5ea1c669552bebbecd",
       "source_form": "file bytes",
       "runtime_version": "MSVC 194435228",
-      "runtime_build": "Release · C++17 /O2 · core executable",
+      "runtime_build": "Release \u00b7 C++17 /O2 \u00b7 core executable",
       "executable_sha256": "be51c02e26309cccf11a314a81b9eda4844f340d51007453ef91999c9363ae2a"
     },
     {
@@ -623,7 +623,7 @@
       "source_sha256": "e6394a1ede12e68c6a97009929dd58cfa9c0a27b5dcd9650651e9ed8081c4c71",
       "source_form": "file bytes",
       "runtime_version": ".NET 10.0.12",
-      "runtime_build": "Release · core executable",
+      "runtime_build": "Release \u00b7 core executable",
       "executable_sha256": "db0f7e448ddc031bd7a22c51f2bb25ed2de52d57f97347bf7046ab516a868d5b"
     },
     {
@@ -633,7 +633,7 @@
       "source_sha256": "8f4394dcb411f6203d614c20a123e91bdd8ba2f8f4076c5ea1c669552bebbecd",
       "source_form": "file bytes",
       "runtime_version": "MSVC 194435228",
-      "runtime_build": "Release · C++17 /O2 · core executable",
+      "runtime_build": "Release \u00b7 C++17 /O2 \u00b7 core executable",
       "executable_sha256": "be51c02e26309cccf11a314a81b9eda4844f340d51007453ef91999c9363ae2a"
     },
     {
@@ -723,7 +723,7 @@
       "source_sha256": "e6394a1ede12e68c6a97009929dd58cfa9c0a27b5dcd9650651e9ed8081c4c71",
       "source_form": "file bytes",
       "runtime_version": ".NET 10.0.12",
-      "runtime_build": "Release · core executable",
+      "runtime_build": "Release \u00b7 core executable",
       "executable_sha256": "db0f7e448ddc031bd7a22c51f2bb25ed2de52d57f97347bf7046ab516a868d5b"
     },
     {
@@ -733,7 +733,7 @@
       "source_sha256": "8f4394dcb411f6203d614c20a123e91bdd8ba2f8f4076c5ea1c669552bebbecd",
       "source_form": "file bytes",
       "runtime_version": "MSVC 194435228",
-      "runtime_build": "Release · C++17 /O2 · core executable",
+      "runtime_build": "Release \u00b7 C++17 /O2 \u00b7 core executable",
       "executable_sha256": "be51c02e26309cccf11a314a81b9eda4844f340d51007453ef91999c9363ae2a"
     },
     {
@@ -823,7 +823,7 @@
       "source_sha256": "e6394a1ede12e68c6a97009929dd58cfa9c0a27b5dcd9650651e9ed8081c4c71",
       "source_form": "file bytes",
       "runtime_version": ".NET 10.0.12",
-      "runtime_build": "Release · core executable",
+      "runtime_build": "Release \u00b7 core executable",
       "executable_sha256": "db0f7e448ddc031bd7a22c51f2bb25ed2de52d57f97347bf7046ab516a868d5b"
     },
     {
@@ -833,8 +833,816 @@
       "source_sha256": "8f4394dcb411f6203d614c20a123e91bdd8ba2f8f4076c5ea1c669552bebbecd",
       "source_form": "file bytes",
       "runtime_version": "MSVC 194435228",
-      "runtime_build": "Release · C++17 /O2 · core executable",
+      "runtime_build": "Release \u00b7 C++17 /O2 \u00b7 core executable",
       "executable_sha256": "be51c02e26309cccf11a314a81b9eda4844f340d51007453ef91999c9363ae2a"
+    },
+    {
+      "workload": "B09",
+      "profile": "verse-standalone",
+      "source": "implementations/verse-clr/extended_core.verse",
+      "source_sha256": "52fafbc1f4f01fe48fdf7a1a7f0d83243e3c836f0472fe343996d9bb9bafe5eb",
+      "source_form": "generated Windows script (CRLF)",
+      "runtime_version": "0.1.0",
+      "runtime_build": "Shipping",
+      "executable_sha256": "b338a80e28b2d84e40d585647afb30596a44ca52aff702986994ff112c9175d8"
+    },
+    {
+      "workload": "B09",
+      "profile": "verse-vm",
+      "source": "implementations/verse-clr/extended_core.verse",
+      "source_sha256": "afb48bdc1c065e0920bfba8f05a7ca7b2fdc081a3716234e214c6063fc98b537",
+      "source_form": "generated Windows script (CRLF)",
+      "runtime_version": "UE 6.0.0",
+      "runtime_build": "Shipping",
+      "executable_sha256": "85e024ad16f67d4311546dc0715d0f05a1e37c17770b9f336cc4b4224f670a8c"
+    },
+    {
+      "workload": "B09",
+      "profile": "verse-bpvm",
+      "source": "implementations/verse-clr/extended_core.verse",
+      "source_sha256": "afb48bdc1c065e0920bfba8f05a7ca7b2fdc081a3716234e214c6063fc98b537",
+      "source_form": "generated Windows script (CRLF)",
+      "runtime_version": "UE 6.0.0",
+      "runtime_build": "Shipping",
+      "executable_sha256": "05cf8dfc874abe0fb67a839fbcf4c3e822977195b2c6e359e9667d93ec8742df"
+    },
+    {
+      "workload": "B09",
+      "profile": "gdscript",
+      "source": "implementations/gdscript/extended.gd",
+      "source_sha256": "fd43aef3061d821feaf56bd46088669ef0b1f3f06d1b9fddb7e7c3897863cccf",
+      "source_form": "file bytes",
+      "runtime_version": "Godot 4.8 stable",
+      "runtime_build": "Official stable build",
+      "executable_sha256": "ed6b4ff9746751385a42427bc2000307002a220d3672a9aed9c0fea44669527e"
+    },
+    {
+      "workload": "B09",
+      "profile": "angelscript",
+      "source": "implementations/angelscript/extended.as",
+      "source_sha256": "8df0e88f032b186021c891fe5ec0ae0a126f7fd5a7715c06b03839584f1a0ea9",
+      "source_form": "file bytes",
+      "runtime_version": "2.39.0",
+      "runtime_build": "Release",
+      "executable_sha256": "a0a64db4f9f241b5908a9f2008528824c5993eba90239c8ffab6cea1817b3cc2"
+    },
+    {
+      "workload": "B09",
+      "profile": "lua54",
+      "source": "implementations/lua/extended.lua",
+      "source_sha256": "41d3307482a42fa61f084ae54c0010692a2ff88195d4401e7d30aa1c5df389d6",
+      "source_form": "file bytes",
+      "runtime_version": "5.4.9",
+      "runtime_build": "Runtime distribution; compiler configuration not recorded",
+      "executable_sha256": "12e43a038a83557d38becabad78df7178f87f7e41d64eb52f00f5d4cfc3ac275"
+    },
+    {
+      "workload": "B09",
+      "profile": "python",
+      "source": "implementations/python/extended.py",
+      "source_sha256": "21c8b24cbddc5af649bf83ab4df6c78ed20cf8714b416468e67bfefb6f33fd36",
+      "source_form": "file bytes; module docstring normalized",
+      "runtime_version": "3.12.11",
+      "runtime_build": "Runtime distribution; compiler configuration not recorded",
+      "executable_sha256": "8f2aaa9869c2490152105fc1016f5a2fa7e00ca249e95de7c654437f01b1c182",
+      "measured_source_sha256": "f150f49fc7b7c5258abd8e70b5f610cde482d8e810a2129eb33563b664945f90"
+    },
+    {
+      "workload": "B09",
+      "profile": "node",
+      "source": "implementations/node/extended.js",
+      "source_sha256": "c9d76c23feae5357034ffcdd436bd6c6b1f97736528cc97a1073d2f9d135721b",
+      "source_form": "file bytes",
+      "runtime_version": "24.19.0",
+      "runtime_build": "Runtime distribution; compiler configuration not recorded",
+      "executable_sha256": "3602f2bb1a10f2cbab4c36886218a33c1ab3db87290e73b033c46c77147d0237"
+    },
+    {
+      "workload": "B09",
+      "profile": "csharp",
+      "source": "implementations/csharp-extended/Program.cs",
+      "source_sha256": "898c2e36e1a42c9a06e6e187cd5e4290c116a9746568eb9fd26d1eac7e6b6031",
+      "source_form": "file bytes",
+      "runtime_version": ".NET 10.0.12",
+      "runtime_build": "Release \u00b7 extended executable",
+      "executable_sha256": "d328211cab1c37599269ae2c625dd6815ef91e60ef5b6136244bb4513b747427"
+    },
+    {
+      "workload": "B09",
+      "profile": "cpp",
+      "source": "implementations/cpp/extended.cpp",
+      "source_sha256": "abc3745e95dcd45608f67ba3eb2948bc9e452566951b9fa6c06833a710288f2d",
+      "source_form": "file bytes",
+      "runtime_version": "MSVC 194435228",
+      "runtime_build": "Release \u00b7 C++17 /O2 \u00b7 extended executable",
+      "executable_sha256": "f68dd7045bde6436b3c7eefc870ae9c1d0b99e5e008b7aa1fca2ef2dba29f1d3"
+    },
+    {
+      "workload": "B10",
+      "profile": "verse-standalone",
+      "source": "implementations/verse-clr/extended_core.verse",
+      "source_sha256": "ff1063cbc05a1572e0a6ff402a7bc16803f2c67aa212fe5743b5906d79316c98",
+      "source_form": "generated Windows script (CRLF)",
+      "runtime_version": "0.1.0",
+      "runtime_build": "Shipping",
+      "executable_sha256": "b338a80e28b2d84e40d585647afb30596a44ca52aff702986994ff112c9175d8"
+    },
+    {
+      "workload": "B10",
+      "profile": "verse-vm",
+      "source": "implementations/verse-clr/extended_core.verse",
+      "source_sha256": "07c307baa4d835ffedf7cd67551ffdaf0fdb0978caa9c8ec21a1ea6682c65053",
+      "source_form": "generated Windows script (CRLF)",
+      "runtime_version": "UE 6.0.0",
+      "runtime_build": "Shipping",
+      "executable_sha256": "85e024ad16f67d4311546dc0715d0f05a1e37c17770b9f336cc4b4224f670a8c"
+    },
+    {
+      "workload": "B10",
+      "profile": "verse-bpvm",
+      "source": "implementations/verse-clr/extended_core.verse",
+      "source_sha256": "07c307baa4d835ffedf7cd67551ffdaf0fdb0978caa9c8ec21a1ea6682c65053",
+      "source_form": "generated Windows script (CRLF)",
+      "runtime_version": "UE 6.0.0",
+      "runtime_build": "Shipping",
+      "executable_sha256": "05cf8dfc874abe0fb67a839fbcf4c3e822977195b2c6e359e9667d93ec8742df"
+    },
+    {
+      "workload": "B10",
+      "profile": "gdscript",
+      "source": "implementations/gdscript/extended.gd",
+      "source_sha256": "fd43aef3061d821feaf56bd46088669ef0b1f3f06d1b9fddb7e7c3897863cccf",
+      "source_form": "file bytes",
+      "runtime_version": "Godot 4.8 stable",
+      "runtime_build": "Official stable build",
+      "executable_sha256": "ed6b4ff9746751385a42427bc2000307002a220d3672a9aed9c0fea44669527e"
+    },
+    {
+      "workload": "B10",
+      "profile": "angelscript",
+      "source": "implementations/angelscript/extended.as",
+      "source_sha256": "8df0e88f032b186021c891fe5ec0ae0a126f7fd5a7715c06b03839584f1a0ea9",
+      "source_form": "file bytes",
+      "runtime_version": "2.39.0",
+      "runtime_build": "Release",
+      "executable_sha256": "a0a64db4f9f241b5908a9f2008528824c5993eba90239c8ffab6cea1817b3cc2"
+    },
+    {
+      "workload": "B10",
+      "profile": "lua54",
+      "source": "implementations/lua/extended.lua",
+      "source_sha256": "41d3307482a42fa61f084ae54c0010692a2ff88195d4401e7d30aa1c5df389d6",
+      "source_form": "file bytes",
+      "runtime_version": "5.4.9",
+      "runtime_build": "Runtime distribution; compiler configuration not recorded",
+      "executable_sha256": "12e43a038a83557d38becabad78df7178f87f7e41d64eb52f00f5d4cfc3ac275"
+    },
+    {
+      "workload": "B10",
+      "profile": "python",
+      "source": "implementations/python/extended.py",
+      "source_sha256": "21c8b24cbddc5af649bf83ab4df6c78ed20cf8714b416468e67bfefb6f33fd36",
+      "source_form": "file bytes; module docstring normalized",
+      "runtime_version": "3.12.11",
+      "runtime_build": "Runtime distribution; compiler configuration not recorded",
+      "executable_sha256": "8f2aaa9869c2490152105fc1016f5a2fa7e00ca249e95de7c654437f01b1c182",
+      "measured_source_sha256": "f150f49fc7b7c5258abd8e70b5f610cde482d8e810a2129eb33563b664945f90"
+    },
+    {
+      "workload": "B10",
+      "profile": "node",
+      "source": "implementations/node/extended.js",
+      "source_sha256": "c9d76c23feae5357034ffcdd436bd6c6b1f97736528cc97a1073d2f9d135721b",
+      "source_form": "file bytes",
+      "runtime_version": "24.19.0",
+      "runtime_build": "Runtime distribution; compiler configuration not recorded",
+      "executable_sha256": "3602f2bb1a10f2cbab4c36886218a33c1ab3db87290e73b033c46c77147d0237"
+    },
+    {
+      "workload": "B10",
+      "profile": "csharp",
+      "source": "implementations/csharp-extended/Program.cs",
+      "source_sha256": "898c2e36e1a42c9a06e6e187cd5e4290c116a9746568eb9fd26d1eac7e6b6031",
+      "source_form": "file bytes",
+      "runtime_version": ".NET 10.0.12",
+      "runtime_build": "Release \u00b7 extended executable",
+      "executable_sha256": "d328211cab1c37599269ae2c625dd6815ef91e60ef5b6136244bb4513b747427"
+    },
+    {
+      "workload": "B10",
+      "profile": "cpp",
+      "source": "implementations/cpp/extended.cpp",
+      "source_sha256": "abc3745e95dcd45608f67ba3eb2948bc9e452566951b9fa6c06833a710288f2d",
+      "source_form": "file bytes",
+      "runtime_version": "MSVC 194435228",
+      "runtime_build": "Release \u00b7 C++17 /O2 \u00b7 extended executable",
+      "executable_sha256": "f68dd7045bde6436b3c7eefc870ae9c1d0b99e5e008b7aa1fca2ef2dba29f1d3"
+    },
+    {
+      "workload": "B11",
+      "profile": "verse-standalone",
+      "source": "implementations/verse-clr/extended_gameplay.verse",
+      "source_sha256": "520293e0829b4d3b0a779b36c7ceb187283fb56979009e105e4a38c2f871ccd8",
+      "source_form": "generated Windows script (CRLF)",
+      "runtime_version": "0.1.0",
+      "runtime_build": "Shipping",
+      "executable_sha256": "b338a80e28b2d84e40d585647afb30596a44ca52aff702986994ff112c9175d8"
+    },
+    {
+      "workload": "B11",
+      "profile": "verse-vm",
+      "source": "implementations/verse-clr/extended_gameplay.verse",
+      "source_sha256": "6237d43b13b420796f5157f75097ed137672f585f8c3cff49aeb954d363d5942",
+      "source_form": "generated Windows script (CRLF)",
+      "runtime_version": "UE 6.0.0",
+      "runtime_build": "Shipping",
+      "executable_sha256": "85e024ad16f67d4311546dc0715d0f05a1e37c17770b9f336cc4b4224f670a8c"
+    },
+    {
+      "workload": "B11",
+      "profile": "verse-bpvm",
+      "source": "implementations/verse-clr/extended_gameplay.verse",
+      "source_sha256": "6237d43b13b420796f5157f75097ed137672f585f8c3cff49aeb954d363d5942",
+      "source_form": "generated Windows script (CRLF)",
+      "runtime_version": "UE 6.0.0",
+      "runtime_build": "Shipping",
+      "executable_sha256": "05cf8dfc874abe0fb67a839fbcf4c3e822977195b2c6e359e9667d93ec8742df"
+    },
+    {
+      "workload": "B11",
+      "profile": "gdscript",
+      "source": "implementations/gdscript/extended.gd",
+      "source_sha256": "fd43aef3061d821feaf56bd46088669ef0b1f3f06d1b9fddb7e7c3897863cccf",
+      "source_form": "file bytes",
+      "runtime_version": "Godot 4.8 stable",
+      "runtime_build": "Official stable build",
+      "executable_sha256": "ed6b4ff9746751385a42427bc2000307002a220d3672a9aed9c0fea44669527e"
+    },
+    {
+      "workload": "B11",
+      "profile": "angelscript",
+      "source": "implementations/angelscript/extended.as",
+      "source_sha256": "8df0e88f032b186021c891fe5ec0ae0a126f7fd5a7715c06b03839584f1a0ea9",
+      "source_form": "file bytes",
+      "runtime_version": "2.39.0",
+      "runtime_build": "Release",
+      "executable_sha256": "a0a64db4f9f241b5908a9f2008528824c5993eba90239c8ffab6cea1817b3cc2"
+    },
+    {
+      "workload": "B11",
+      "profile": "lua54",
+      "source": "implementations/lua/extended.lua",
+      "source_sha256": "41d3307482a42fa61f084ae54c0010692a2ff88195d4401e7d30aa1c5df389d6",
+      "source_form": "file bytes",
+      "runtime_version": "5.4.9",
+      "runtime_build": "Runtime distribution; compiler configuration not recorded",
+      "executable_sha256": "12e43a038a83557d38becabad78df7178f87f7e41d64eb52f00f5d4cfc3ac275"
+    },
+    {
+      "workload": "B11",
+      "profile": "python",
+      "source": "implementations/python/extended.py",
+      "source_sha256": "21c8b24cbddc5af649bf83ab4df6c78ed20cf8714b416468e67bfefb6f33fd36",
+      "source_form": "file bytes; module docstring normalized",
+      "runtime_version": "3.12.11",
+      "runtime_build": "Runtime distribution; compiler configuration not recorded",
+      "executable_sha256": "8f2aaa9869c2490152105fc1016f5a2fa7e00ca249e95de7c654437f01b1c182",
+      "measured_source_sha256": "f150f49fc7b7c5258abd8e70b5f610cde482d8e810a2129eb33563b664945f90"
+    },
+    {
+      "workload": "B11",
+      "profile": "node",
+      "source": "implementations/node/extended.js",
+      "source_sha256": "c9d76c23feae5357034ffcdd436bd6c6b1f97736528cc97a1073d2f9d135721b",
+      "source_form": "file bytes",
+      "runtime_version": "24.19.0",
+      "runtime_build": "Runtime distribution; compiler configuration not recorded",
+      "executable_sha256": "3602f2bb1a10f2cbab4c36886218a33c1ab3db87290e73b033c46c77147d0237"
+    },
+    {
+      "workload": "B11",
+      "profile": "csharp",
+      "source": "implementations/csharp-extended/Program.cs",
+      "source_sha256": "898c2e36e1a42c9a06e6e187cd5e4290c116a9746568eb9fd26d1eac7e6b6031",
+      "source_form": "file bytes",
+      "runtime_version": ".NET 10.0.12",
+      "runtime_build": "Release \u00b7 extended executable",
+      "executable_sha256": "d328211cab1c37599269ae2c625dd6815ef91e60ef5b6136244bb4513b747427"
+    },
+    {
+      "workload": "B11",
+      "profile": "cpp",
+      "source": "implementations/cpp/extended.cpp",
+      "source_sha256": "abc3745e95dcd45608f67ba3eb2948bc9e452566951b9fa6c06833a710288f2d",
+      "source_form": "file bytes",
+      "runtime_version": "MSVC 194435228",
+      "runtime_build": "Release \u00b7 C++17 /O2 \u00b7 extended executable",
+      "executable_sha256": "f68dd7045bde6436b3c7eefc870ae9c1d0b99e5e008b7aa1fca2ef2dba29f1d3"
+    },
+    {
+      "workload": "B12",
+      "profile": "verse-standalone",
+      "source": "implementations/verse-clr/extended_core.verse",
+      "source_sha256": "437f06a09f247ce22844ccdda76700dcc90451d6cb314fa6fd73aa400926f683",
+      "source_form": "generated Windows script (CRLF)",
+      "runtime_version": "0.1.0",
+      "runtime_build": "Shipping",
+      "executable_sha256": "b338a80e28b2d84e40d585647afb30596a44ca52aff702986994ff112c9175d8"
+    },
+    {
+      "workload": "B12",
+      "profile": "verse-vm",
+      "source": "implementations/verse-clr/extended_core.verse",
+      "source_sha256": "33f52370ed6398ded65ad10cc9d41ee86f08b153a7592d5b4abb626bf47a89dd",
+      "source_form": "generated Windows script (CRLF)",
+      "runtime_version": "UE 6.0.0",
+      "runtime_build": "Shipping",
+      "executable_sha256": "85e024ad16f67d4311546dc0715d0f05a1e37c17770b9f336cc4b4224f670a8c"
+    },
+    {
+      "workload": "B12",
+      "profile": "verse-bpvm",
+      "source": "implementations/verse-clr/extended_core.verse",
+      "source_sha256": "33f52370ed6398ded65ad10cc9d41ee86f08b153a7592d5b4abb626bf47a89dd",
+      "source_form": "generated Windows script (CRLF)",
+      "runtime_version": "UE 6.0.0",
+      "runtime_build": "Shipping",
+      "executable_sha256": "05cf8dfc874abe0fb67a839fbcf4c3e822977195b2c6e359e9667d93ec8742df"
+    },
+    {
+      "workload": "B12",
+      "profile": "gdscript",
+      "source": "implementations/gdscript/extended.gd",
+      "source_sha256": "fd43aef3061d821feaf56bd46088669ef0b1f3f06d1b9fddb7e7c3897863cccf",
+      "source_form": "file bytes",
+      "runtime_version": "Godot 4.8 stable",
+      "runtime_build": "Official stable build",
+      "executable_sha256": "ed6b4ff9746751385a42427bc2000307002a220d3672a9aed9c0fea44669527e"
+    },
+    {
+      "workload": "B12",
+      "profile": "angelscript",
+      "source": "implementations/angelscript/extended.as",
+      "source_sha256": "8df0e88f032b186021c891fe5ec0ae0a126f7fd5a7715c06b03839584f1a0ea9",
+      "source_form": "file bytes",
+      "runtime_version": "2.39.0",
+      "runtime_build": "Release",
+      "executable_sha256": "a0a64db4f9f241b5908a9f2008528824c5993eba90239c8ffab6cea1817b3cc2"
+    },
+    {
+      "workload": "B12",
+      "profile": "lua54",
+      "source": "implementations/lua/extended.lua",
+      "source_sha256": "41d3307482a42fa61f084ae54c0010692a2ff88195d4401e7d30aa1c5df389d6",
+      "source_form": "file bytes",
+      "runtime_version": "5.4.9",
+      "runtime_build": "Runtime distribution; compiler configuration not recorded",
+      "executable_sha256": "12e43a038a83557d38becabad78df7178f87f7e41d64eb52f00f5d4cfc3ac275"
+    },
+    {
+      "workload": "B12",
+      "profile": "python",
+      "source": "implementations/python/extended.py",
+      "source_sha256": "21c8b24cbddc5af649bf83ab4df6c78ed20cf8714b416468e67bfefb6f33fd36",
+      "source_form": "file bytes; module docstring normalized",
+      "runtime_version": "3.12.11",
+      "runtime_build": "Runtime distribution; compiler configuration not recorded",
+      "executable_sha256": "8f2aaa9869c2490152105fc1016f5a2fa7e00ca249e95de7c654437f01b1c182",
+      "measured_source_sha256": "f150f49fc7b7c5258abd8e70b5f610cde482d8e810a2129eb33563b664945f90"
+    },
+    {
+      "workload": "B12",
+      "profile": "node",
+      "source": "implementations/node/extended.js",
+      "source_sha256": "c9d76c23feae5357034ffcdd436bd6c6b1f97736528cc97a1073d2f9d135721b",
+      "source_form": "file bytes",
+      "runtime_version": "24.19.0",
+      "runtime_build": "Runtime distribution; compiler configuration not recorded",
+      "executable_sha256": "3602f2bb1a10f2cbab4c36886218a33c1ab3db87290e73b033c46c77147d0237"
+    },
+    {
+      "workload": "B12",
+      "profile": "csharp",
+      "source": "implementations/csharp-extended/Program.cs",
+      "source_sha256": "898c2e36e1a42c9a06e6e187cd5e4290c116a9746568eb9fd26d1eac7e6b6031",
+      "source_form": "file bytes",
+      "runtime_version": ".NET 10.0.12",
+      "runtime_build": "Release \u00b7 extended executable",
+      "executable_sha256": "d328211cab1c37599269ae2c625dd6815ef91e60ef5b6136244bb4513b747427"
+    },
+    {
+      "workload": "B12",
+      "profile": "cpp",
+      "source": "implementations/cpp/extended.cpp",
+      "source_sha256": "abc3745e95dcd45608f67ba3eb2948bc9e452566951b9fa6c06833a710288f2d",
+      "source_form": "file bytes",
+      "runtime_version": "MSVC 194435228",
+      "runtime_build": "Release \u00b7 C++17 /O2 \u00b7 extended executable",
+      "executable_sha256": "f68dd7045bde6436b3c7eefc870ae9c1d0b99e5e008b7aa1fca2ef2dba29f1d3"
+    },
+    {
+      "workload": "B13",
+      "profile": "verse-standalone",
+      "source": "implementations/verse-clr/extended_core.verse",
+      "source_sha256": "adc854fd7c5e7fb7e49eee35a7091985023586d2d9336a07c2892e6f744fefd0",
+      "source_form": "generated Windows script (CRLF)",
+      "runtime_version": "0.1.0",
+      "runtime_build": "Shipping",
+      "executable_sha256": "b338a80e28b2d84e40d585647afb30596a44ca52aff702986994ff112c9175d8"
+    },
+    {
+      "workload": "B13",
+      "profile": "verse-vm",
+      "source": "implementations/verse-clr/extended_core.verse",
+      "source_sha256": "338663b676ada707fd72db247f3345a46f81dbb2703ecf738b7996e61dcec23c",
+      "source_form": "generated Windows script (CRLF)",
+      "runtime_version": "UE 6.0.0",
+      "runtime_build": "Shipping",
+      "executable_sha256": "85e024ad16f67d4311546dc0715d0f05a1e37c17770b9f336cc4b4224f670a8c"
+    },
+    {
+      "workload": "B13",
+      "profile": "verse-bpvm",
+      "source": "implementations/verse-clr/extended_core.verse",
+      "source_sha256": "338663b676ada707fd72db247f3345a46f81dbb2703ecf738b7996e61dcec23c",
+      "source_form": "generated Windows script (CRLF)",
+      "runtime_version": "UE 6.0.0",
+      "runtime_build": "Shipping",
+      "executable_sha256": "05cf8dfc874abe0fb67a839fbcf4c3e822977195b2c6e359e9667d93ec8742df"
+    },
+    {
+      "workload": "B13",
+      "profile": "gdscript",
+      "source": "implementations/gdscript/extended.gd",
+      "source_sha256": "fd43aef3061d821feaf56bd46088669ef0b1f3f06d1b9fddb7e7c3897863cccf",
+      "source_form": "file bytes",
+      "runtime_version": "Godot 4.8 stable",
+      "runtime_build": "Official stable build",
+      "executable_sha256": "ed6b4ff9746751385a42427bc2000307002a220d3672a9aed9c0fea44669527e"
+    },
+    {
+      "workload": "B13",
+      "profile": "angelscript",
+      "source": "implementations/angelscript/extended.as",
+      "source_sha256": "8df0e88f032b186021c891fe5ec0ae0a126f7fd5a7715c06b03839584f1a0ea9",
+      "source_form": "file bytes",
+      "runtime_version": "2.39.0",
+      "runtime_build": "Release",
+      "executable_sha256": "a0a64db4f9f241b5908a9f2008528824c5993eba90239c8ffab6cea1817b3cc2"
+    },
+    {
+      "workload": "B13",
+      "profile": "lua54",
+      "source": "implementations/lua/extended.lua",
+      "source_sha256": "41d3307482a42fa61f084ae54c0010692a2ff88195d4401e7d30aa1c5df389d6",
+      "source_form": "file bytes",
+      "runtime_version": "5.4.9",
+      "runtime_build": "Runtime distribution; compiler configuration not recorded",
+      "executable_sha256": "12e43a038a83557d38becabad78df7178f87f7e41d64eb52f00f5d4cfc3ac275"
+    },
+    {
+      "workload": "B13",
+      "profile": "python",
+      "source": "implementations/python/extended.py",
+      "source_sha256": "21c8b24cbddc5af649bf83ab4df6c78ed20cf8714b416468e67bfefb6f33fd36",
+      "source_form": "file bytes; module docstring normalized",
+      "runtime_version": "3.12.11",
+      "runtime_build": "Runtime distribution; compiler configuration not recorded",
+      "executable_sha256": "8f2aaa9869c2490152105fc1016f5a2fa7e00ca249e95de7c654437f01b1c182",
+      "measured_source_sha256": "f150f49fc7b7c5258abd8e70b5f610cde482d8e810a2129eb33563b664945f90"
+    },
+    {
+      "workload": "B13",
+      "profile": "node",
+      "source": "implementations/node/extended.js",
+      "source_sha256": "c9d76c23feae5357034ffcdd436bd6c6b1f97736528cc97a1073d2f9d135721b",
+      "source_form": "file bytes",
+      "runtime_version": "24.19.0",
+      "runtime_build": "Runtime distribution; compiler configuration not recorded",
+      "executable_sha256": "3602f2bb1a10f2cbab4c36886218a33c1ab3db87290e73b033c46c77147d0237"
+    },
+    {
+      "workload": "B13",
+      "profile": "csharp",
+      "source": "implementations/csharp-extended/Program.cs",
+      "source_sha256": "898c2e36e1a42c9a06e6e187cd5e4290c116a9746568eb9fd26d1eac7e6b6031",
+      "source_form": "file bytes",
+      "runtime_version": ".NET 10.0.12",
+      "runtime_build": "Release \u00b7 extended executable",
+      "executable_sha256": "d328211cab1c37599269ae2c625dd6815ef91e60ef5b6136244bb4513b747427"
+    },
+    {
+      "workload": "B13",
+      "profile": "cpp",
+      "source": "implementations/cpp/extended.cpp",
+      "source_sha256": "abc3745e95dcd45608f67ba3eb2948bc9e452566951b9fa6c06833a710288f2d",
+      "source_form": "file bytes",
+      "runtime_version": "MSVC 194435228",
+      "runtime_build": "Release \u00b7 C++17 /O2 \u00b7 extended executable",
+      "executable_sha256": "f68dd7045bde6436b3c7eefc870ae9c1d0b99e5e008b7aa1fca2ef2dba29f1d3"
+    },
+    {
+      "workload": "B14",
+      "profile": "verse-standalone",
+      "source": "implementations/verse-clr/extended_gameplay.verse",
+      "source_sha256": "1178612a00c12e4ec31964d45a392f98ecc033b8a9369da234be226e8af26875",
+      "source_form": "generated Windows script (CRLF)",
+      "runtime_version": "0.1.0",
+      "runtime_build": "Shipping",
+      "executable_sha256": "b338a80e28b2d84e40d585647afb30596a44ca52aff702986994ff112c9175d8"
+    },
+    {
+      "workload": "B14",
+      "profile": "verse-vm",
+      "source": "implementations/verse-clr/extended_gameplay.verse",
+      "source_sha256": "5ff11193b3780d33867fea55d9c242d712388318833404248e36db81af43f94c",
+      "source_form": "generated Windows script (CRLF)",
+      "runtime_version": "UE 6.0.0",
+      "runtime_build": "Shipping",
+      "executable_sha256": "85e024ad16f67d4311546dc0715d0f05a1e37c17770b9f336cc4b4224f670a8c"
+    },
+    {
+      "workload": "B14",
+      "profile": "verse-bpvm",
+      "source": "implementations/verse-clr/extended_gameplay.verse",
+      "source_sha256": "5ff11193b3780d33867fea55d9c242d712388318833404248e36db81af43f94c",
+      "source_form": "generated Windows script (CRLF)",
+      "runtime_version": "UE 6.0.0",
+      "runtime_build": "Shipping",
+      "executable_sha256": "05cf8dfc874abe0fb67a839fbcf4c3e822977195b2c6e359e9667d93ec8742df"
+    },
+    {
+      "workload": "B14",
+      "profile": "gdscript",
+      "source": "implementations/gdscript/extended.gd",
+      "source_sha256": "fd43aef3061d821feaf56bd46088669ef0b1f3f06d1b9fddb7e7c3897863cccf",
+      "source_form": "file bytes",
+      "runtime_version": "Godot 4.8 stable",
+      "runtime_build": "Official stable build",
+      "executable_sha256": "ed6b4ff9746751385a42427bc2000307002a220d3672a9aed9c0fea44669527e"
+    },
+    {
+      "workload": "B14",
+      "profile": "angelscript",
+      "source": "implementations/angelscript/extended.as",
+      "source_sha256": "8df0e88f032b186021c891fe5ec0ae0a126f7fd5a7715c06b03839584f1a0ea9",
+      "source_form": "file bytes",
+      "runtime_version": "2.39.0",
+      "runtime_build": "Release",
+      "executable_sha256": "a0a64db4f9f241b5908a9f2008528824c5993eba90239c8ffab6cea1817b3cc2"
+    },
+    {
+      "workload": "B14",
+      "profile": "lua54",
+      "source": "implementations/lua/extended.lua",
+      "source_sha256": "41d3307482a42fa61f084ae54c0010692a2ff88195d4401e7d30aa1c5df389d6",
+      "source_form": "file bytes",
+      "runtime_version": "5.4.9",
+      "runtime_build": "Runtime distribution; compiler configuration not recorded",
+      "executable_sha256": "12e43a038a83557d38becabad78df7178f87f7e41d64eb52f00f5d4cfc3ac275"
+    },
+    {
+      "workload": "B14",
+      "profile": "python",
+      "source": "implementations/python/extended.py",
+      "source_sha256": "21c8b24cbddc5af649bf83ab4df6c78ed20cf8714b416468e67bfefb6f33fd36",
+      "source_form": "file bytes; module docstring normalized",
+      "runtime_version": "3.12.11",
+      "runtime_build": "Runtime distribution; compiler configuration not recorded",
+      "executable_sha256": "8f2aaa9869c2490152105fc1016f5a2fa7e00ca249e95de7c654437f01b1c182",
+      "measured_source_sha256": "f150f49fc7b7c5258abd8e70b5f610cde482d8e810a2129eb33563b664945f90"
+    },
+    {
+      "workload": "B14",
+      "profile": "node",
+      "source": "implementations/node/extended.js",
+      "source_sha256": "c9d76c23feae5357034ffcdd436bd6c6b1f97736528cc97a1073d2f9d135721b",
+      "source_form": "file bytes",
+      "runtime_version": "24.19.0",
+      "runtime_build": "Runtime distribution; compiler configuration not recorded",
+      "executable_sha256": "3602f2bb1a10f2cbab4c36886218a33c1ab3db87290e73b033c46c77147d0237"
+    },
+    {
+      "workload": "B14",
+      "profile": "csharp",
+      "source": "implementations/csharp-extended/Program.cs",
+      "source_sha256": "898c2e36e1a42c9a06e6e187cd5e4290c116a9746568eb9fd26d1eac7e6b6031",
+      "source_form": "file bytes",
+      "runtime_version": ".NET 10.0.12",
+      "runtime_build": "Release \u00b7 extended executable",
+      "executable_sha256": "d328211cab1c37599269ae2c625dd6815ef91e60ef5b6136244bb4513b747427"
+    },
+    {
+      "workload": "B14",
+      "profile": "cpp",
+      "source": "implementations/cpp/extended.cpp",
+      "source_sha256": "abc3745e95dcd45608f67ba3eb2948bc9e452566951b9fa6c06833a710288f2d",
+      "source_form": "file bytes",
+      "runtime_version": "MSVC 194435228",
+      "runtime_build": "Release \u00b7 C++17 /O2 \u00b7 extended executable",
+      "executable_sha256": "f68dd7045bde6436b3c7eefc870ae9c1d0b99e5e008b7aa1fca2ef2dba29f1d3"
+    },
+    {
+      "workload": "B15",
+      "profile": "verse-standalone",
+      "source": "implementations/verse-clr/extended_core.verse",
+      "source_sha256": "b1562b1dcb45d658a36b575d53ed0b83aacbc57a1d0dcc9a1062ad0fa38d51e7",
+      "source_form": "generated Windows script (CRLF)",
+      "runtime_version": "0.1.0",
+      "runtime_build": "Shipping",
+      "executable_sha256": "b338a80e28b2d84e40d585647afb30596a44ca52aff702986994ff112c9175d8"
+    },
+    {
+      "workload": "B15",
+      "profile": "verse-vm",
+      "source": "implementations/verse-clr/extended_core.verse",
+      "source_sha256": "90a5ebd10470dab798bce891cf99440fafaae2ab45c4b0a77b5ea76570d346d6",
+      "source_form": "generated Windows script (CRLF)",
+      "runtime_version": "UE 6.0.0",
+      "runtime_build": "Shipping",
+      "executable_sha256": "85e024ad16f67d4311546dc0715d0f05a1e37c17770b9f336cc4b4224f670a8c"
+    },
+    {
+      "workload": "B15",
+      "profile": "verse-bpvm",
+      "source": "implementations/verse-clr/extended_core.verse",
+      "source_sha256": "90a5ebd10470dab798bce891cf99440fafaae2ab45c4b0a77b5ea76570d346d6",
+      "source_form": "generated Windows script (CRLF)",
+      "runtime_version": "UE 6.0.0",
+      "runtime_build": "Shipping",
+      "executable_sha256": "05cf8dfc874abe0fb67a839fbcf4c3e822977195b2c6e359e9667d93ec8742df"
+    },
+    {
+      "workload": "B15",
+      "profile": "gdscript",
+      "source": "implementations/gdscript/extended.gd",
+      "source_sha256": "fd43aef3061d821feaf56bd46088669ef0b1f3f06d1b9fddb7e7c3897863cccf",
+      "source_form": "file bytes",
+      "runtime_version": "Godot 4.8 stable",
+      "runtime_build": "Official stable build",
+      "executable_sha256": "ed6b4ff9746751385a42427bc2000307002a220d3672a9aed9c0fea44669527e"
+    },
+    {
+      "workload": "B15",
+      "profile": "angelscript",
+      "source": "implementations/angelscript/extended.as",
+      "source_sha256": "8df0e88f032b186021c891fe5ec0ae0a126f7fd5a7715c06b03839584f1a0ea9",
+      "source_form": "file bytes",
+      "runtime_version": "2.39.0",
+      "runtime_build": "Release",
+      "executable_sha256": "a0a64db4f9f241b5908a9f2008528824c5993eba90239c8ffab6cea1817b3cc2"
+    },
+    {
+      "workload": "B15",
+      "profile": "lua54",
+      "source": "implementations/lua/extended.lua",
+      "source_sha256": "41d3307482a42fa61f084ae54c0010692a2ff88195d4401e7d30aa1c5df389d6",
+      "source_form": "file bytes",
+      "runtime_version": "5.4.9",
+      "runtime_build": "Runtime distribution; compiler configuration not recorded",
+      "executable_sha256": "12e43a038a83557d38becabad78df7178f87f7e41d64eb52f00f5d4cfc3ac275"
+    },
+    {
+      "workload": "B15",
+      "profile": "python",
+      "source": "implementations/python/extended.py",
+      "source_sha256": "21c8b24cbddc5af649bf83ab4df6c78ed20cf8714b416468e67bfefb6f33fd36",
+      "source_form": "file bytes; module docstring normalized",
+      "runtime_version": "3.12.11",
+      "runtime_build": "Runtime distribution; compiler configuration not recorded",
+      "executable_sha256": "8f2aaa9869c2490152105fc1016f5a2fa7e00ca249e95de7c654437f01b1c182",
+      "measured_source_sha256": "f150f49fc7b7c5258abd8e70b5f610cde482d8e810a2129eb33563b664945f90"
+    },
+    {
+      "workload": "B15",
+      "profile": "node",
+      "source": "implementations/node/extended.js",
+      "source_sha256": "c9d76c23feae5357034ffcdd436bd6c6b1f97736528cc97a1073d2f9d135721b",
+      "source_form": "file bytes",
+      "runtime_version": "24.19.0",
+      "runtime_build": "Runtime distribution; compiler configuration not recorded",
+      "executable_sha256": "3602f2bb1a10f2cbab4c36886218a33c1ab3db87290e73b033c46c77147d0237"
+    },
+    {
+      "workload": "B15",
+      "profile": "csharp",
+      "source": "implementations/csharp-extended/Program.cs",
+      "source_sha256": "898c2e36e1a42c9a06e6e187cd5e4290c116a9746568eb9fd26d1eac7e6b6031",
+      "source_form": "file bytes",
+      "runtime_version": ".NET 10.0.12",
+      "runtime_build": "Release \u00b7 extended executable",
+      "executable_sha256": "d328211cab1c37599269ae2c625dd6815ef91e60ef5b6136244bb4513b747427"
+    },
+    {
+      "workload": "B15",
+      "profile": "cpp",
+      "source": "implementations/cpp/extended.cpp",
+      "source_sha256": "abc3745e95dcd45608f67ba3eb2948bc9e452566951b9fa6c06833a710288f2d",
+      "source_form": "file bytes",
+      "runtime_version": "MSVC 194435228",
+      "runtime_build": "Release \u00b7 C++17 /O2 \u00b7 extended executable",
+      "executable_sha256": "f68dd7045bde6436b3c7eefc870ae9c1d0b99e5e008b7aa1fca2ef2dba29f1d3"
+    },
+    {
+      "workload": "B16",
+      "profile": "verse-standalone",
+      "source": "implementations/verse-clr/extended_gameplay.verse",
+      "source_sha256": "7a2761205381f9f31ce05a20ec5f4c0e773996be656d3c613bbcfbf9d511dae4",
+      "source_form": "generated Windows script (CRLF)",
+      "runtime_version": "0.1.0",
+      "runtime_build": "Shipping",
+      "executable_sha256": "b338a80e28b2d84e40d585647afb30596a44ca52aff702986994ff112c9175d8"
+    },
+    {
+      "workload": "B16",
+      "profile": "verse-vm",
+      "source": "implementations/verse-clr/extended_gameplay.verse",
+      "source_sha256": "c796d79d5e8743a78eadda962ad3628d8eaed6e152978e898d76060c9a1a4640",
+      "source_form": "generated Windows script (CRLF)",
+      "runtime_version": "UE 6.0.0",
+      "runtime_build": "Shipping",
+      "executable_sha256": "85e024ad16f67d4311546dc0715d0f05a1e37c17770b9f336cc4b4224f670a8c"
+    },
+    {
+      "workload": "B16",
+      "profile": "verse-bpvm",
+      "source": "implementations/verse-clr/extended_gameplay.verse",
+      "source_sha256": "c796d79d5e8743a78eadda962ad3628d8eaed6e152978e898d76060c9a1a4640",
+      "source_form": "generated Windows script (CRLF)",
+      "runtime_version": "UE 6.0.0",
+      "runtime_build": "Shipping",
+      "executable_sha256": "05cf8dfc874abe0fb67a839fbcf4c3e822977195b2c6e359e9667d93ec8742df"
+    },
+    {
+      "workload": "B16",
+      "profile": "gdscript",
+      "source": "implementations/gdscript/extended.gd",
+      "source_sha256": "fd43aef3061d821feaf56bd46088669ef0b1f3f06d1b9fddb7e7c3897863cccf",
+      "source_form": "file bytes",
+      "runtime_version": "Godot 4.8 stable",
+      "runtime_build": "Official stable build",
+      "executable_sha256": "ed6b4ff9746751385a42427bc2000307002a220d3672a9aed9c0fea44669527e"
+    },
+    {
+      "workload": "B16",
+      "profile": "angelscript",
+      "source": "implementations/angelscript/extended.as",
+      "source_sha256": "8df0e88f032b186021c891fe5ec0ae0a126f7fd5a7715c06b03839584f1a0ea9",
+      "source_form": "file bytes",
+      "runtime_version": "2.39.0",
+      "runtime_build": "Release",
+      "executable_sha256": "a0a64db4f9f241b5908a9f2008528824c5993eba90239c8ffab6cea1817b3cc2"
+    },
+    {
+      "workload": "B16",
+      "profile": "lua54",
+      "source": "implementations/lua/extended.lua",
+      "source_sha256": "41d3307482a42fa61f084ae54c0010692a2ff88195d4401e7d30aa1c5df389d6",
+      "source_form": "file bytes",
+      "runtime_version": "5.4.9",
+      "runtime_build": "Runtime distribution; compiler configuration not recorded",
+      "executable_sha256": "12e43a038a83557d38becabad78df7178f87f7e41d64eb52f00f5d4cfc3ac275"
+    },
+    {
+      "workload": "B16",
+      "profile": "python",
+      "source": "implementations/python/extended.py",
+      "source_sha256": "21c8b24cbddc5af649bf83ab4df6c78ed20cf8714b416468e67bfefb6f33fd36",
+      "source_form": "file bytes; module docstring normalized",
+      "runtime_version": "3.12.11",
+      "runtime_build": "Runtime distribution; compiler configuration not recorded",
+      "executable_sha256": "8f2aaa9869c2490152105fc1016f5a2fa7e00ca249e95de7c654437f01b1c182",
+      "measured_source_sha256": "f150f49fc7b7c5258abd8e70b5f610cde482d8e810a2129eb33563b664945f90"
+    },
+    {
+      "workload": "B16",
+      "profile": "node",
+      "source": "implementations/node/extended.js",
+      "source_sha256": "c9d76c23feae5357034ffcdd436bd6c6b1f97736528cc97a1073d2f9d135721b",
+      "source_form": "file bytes",
+      "runtime_version": "24.19.0",
+      "runtime_build": "Runtime distribution; compiler configuration not recorded",
+      "executable_sha256": "3602f2bb1a10f2cbab4c36886218a33c1ab3db87290e73b033c46c77147d0237"
+    },
+    {
+      "workload": "B16",
+      "profile": "csharp",
+      "source": "implementations/csharp-extended/Program.cs",
+      "source_sha256": "898c2e36e1a42c9a06e6e187cd5e4290c116a9746568eb9fd26d1eac7e6b6031",
+      "source_form": "file bytes",
+      "runtime_version": ".NET 10.0.12",
+      "runtime_build": "Release \u00b7 extended executable",
+      "executable_sha256": "d328211cab1c37599269ae2c625dd6815ef91e60ef5b6136244bb4513b747427"
+    },
+    {
+      "workload": "B16",
+      "profile": "cpp",
+      "source": "implementations/cpp/extended.cpp",
+      "source_sha256": "abc3745e95dcd45608f67ba3eb2948bc9e452566951b9fa6c06833a710288f2d",
+      "source_form": "file bytes",
+      "runtime_version": "MSVC 194435228",
+      "runtime_build": "Release \u00b7 C++17 /O2 \u00b7 extended executable",
+      "executable_sha256": "f68dd7045bde6436b3c7eefc870ae9c1d0b99e5e008b7aa1fca2ef2dba29f1d3"
     }
   ]
 }

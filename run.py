@@ -85,8 +85,10 @@ def verify():
         route = plan(measured["profile"], measured["workload"], "default")
         assert route["source"] == measured["source"], route["source"]
         assert route["source_sha256"] == measured["source_sha256"], route["source"]
+    normalized = sum("measured_source_sha256" in m for m in IDENTITY["measured"])
+    exact = len(IDENTITY["measured"]) - normalized
     print(f"PASS: {len(IDENTITY['source_files'])} source files, {routes} runtime/workload/scale routes, "
-          f"{len(IDENTITY['measured'])} exact published measurement-source identities.")
+          f"{exact} exact measured-source identities, {normalized} docstring-normalized identities.")
     print("Source and route verification only; runtimes were not executed.")
 
 

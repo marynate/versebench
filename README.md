@@ -11,7 +11,7 @@ A reproducible benchmark suite for Verse and game scripting languages.
 
 [![VerseBench controlled benchmark results](docs/benchmark-results.svg)](docs/index.html)
 
-The January 1, 2027 snapshot contains eight completed controlled workloads (B01–B08), comparing ten runtime profiles. B09–B16 have source implementations but no published controlled measurements in this snapshot. Values are whole-process elapsed milliseconds, not pure VM execution time.
+The January 1, 2027 (UTC) snapshot contains all 16 workloads (B01–B16), comparing ten runtime profiles. The chart shows eight selected workloads; the website shows all 16. Values are whole-process elapsed milliseconds, not pure VM execution time.
 
 ## Run a workload
 
