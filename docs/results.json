@@ -58,7 +58,7 @@
     "warmups_per_batch": 5
   },
   "schema": 1,
-  "snapshot_id": "2027-01-01-r03-snapshot-16",
+  "snapshot_id": "2027-01-01-process-to-result-16",
   "suite_version": "1.0",
   "timing_mode": "process_to_result",
   "units": "ms",
